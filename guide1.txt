@@ -1,0 +1,13 @@
+Step 1: Save the Code
+Save the code into a file named heap_sort.c.
+
+Step 2: Compile the Program
+Open the Linux terminal and run:
+cc heap_sort.c
+
+Step 3: Run the Program
+Run the command:
+./a.out
+
+Step 4: Interaction
+Enter the value for n. The program will automatically generate n random numbers, sort them using Heapsort, and display both the sorted list and the time taken.

@@ -1,0 +1,14 @@
+Step 1: Save the Code
+Save the code in a file named strassen.c.
+
+Step 2: Compile the Program
+Open the Linux terminal and run:
+cc strassen.c
+
+Step 3: Run the Program
+Execute using:
+./a.out
+
+Step 4: Interaction
+Enter the dimension of the matrix (e.g., 2 or 4). Strassen's algorithm typically requires matrices with dimensions that are powers of 2.
+Enter the elements row-wise for both matrices when prompted.
